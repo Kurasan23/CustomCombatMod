@@ -24,5 +24,5 @@ A lightweight, realism-focused gameplay modification for **Grand Theft Auto V** 
 
 ## Credits
 
-* Developed by your_nickname
+* Developed by Kurasan23
 * Special thanks to the SHVDN community.
